@@ -4,7 +4,7 @@ deck: 서울시가 11월 18일 강남 SETEC을 무대로 외국인 구직자와 
 category: 경제
 author: 예니뉴스 편집국
 date: 2026-11-23
-status: publish
+status: archived
 sources:
   - 서울특별시, 「2026 서울 외국인 취업채용박람회 개최(11. 18. 수요일)」(글로벌도시정책관 외국인이민담당관, 2026.11.5) | https://news.seoul.go.kr/welfare/archives/584379
   - 서울특별시, 「글로벌 인재와 기업을 한 자리에…서울시, 외국인 채용 우수기업 모집」(글로벌도시정책관 외국인이민담당관, 2026.9.27) | https://www.seoul.go.kr/news/news_report.do?bbsNo=158&nttNo=467125

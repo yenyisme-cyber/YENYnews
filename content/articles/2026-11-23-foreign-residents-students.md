@@ -4,7 +4,7 @@ deck: 행정안전부 집계에서 외국인주민이 4년 연속 늘어 총인�
 category: 사회
 author: 예니뉴스 편집국
 date: 2026-11-23
-status: publish
+status: archived
 sources:
   - 행정안전부, 「국내 거주 외국인주민 수 266만 명, 총인구 대비 5.1%, 4년 연속 증가세 이어가」(사회통합지원과, 2026.10.28 등록) | https://www.mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=130556
   - 행정안전부, 「2025 지방자치단체 외국인주민 현황 통계('25.11.1.기준)」 | https://www.mois.go.kr/frt/bbs/type001/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000014&nttId=130568

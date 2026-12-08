@@ -4,7 +4,7 @@ deck: 국가데이터처 2026년 사회조사에서 지난 1년 동안 인터넷
 category: 교육
 author: 예니뉴스 편집국
 date: 2026-11-30
-status: publish
+status: archived
 sources:
   - 국가데이터처, 「2026년 사회조사 결과(가족, 교육과 훈련, 건강, 범죄와 안전, 생활환경)」(사회통계국 사회통계기획과, 2026.11.18) | https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789741
 ---

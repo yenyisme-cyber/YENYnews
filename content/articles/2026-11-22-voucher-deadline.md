@@ -4,7 +4,7 @@ deck: 서울은 12월 31일까지 쓸 수 있지만 지역·유형마다 기한�
 category: 교육
 author: 예니뉴스 편집국
 date: 2026-11-22
-status: publish
+status: archived
 sources:
   - 복지로, 「2026년 평생교육이용권 신청 시작」(정보제공 교육부, 2026.3.9) | https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309447_1114.html
   - 서울특별시, 「2026년 서울특별시 평생교육이용권 2차 신청 접수 공고」(2026.7.9) | https://www.seoul.go.kr/news/news_notice.do?nttNo=461201

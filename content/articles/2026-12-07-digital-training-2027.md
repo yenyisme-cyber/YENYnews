@@ -4,7 +4,7 @@ deck: 국회가 확정한 내년 예산에서 국민내일배움카드 디지털
 category: 경제
 author: 예니뉴스 편집국
 date: 2026-12-07
-status: publish
+status: archived
 sources:
   - 대한민국 정책브리핑, 「2027년 예산 825조 원 확정…양극화 해소·민생안정 대폭 보강」(2026.12.3) | https://www.korea.kr/news/policyNewsView.do?newsId=148977090
 ---
