@@ -3,8 +3,8 @@ title: 성인 평생학습 참여율 3년 연속 올라 33.7%…취약계층 상
 deck: 성인 셋 중 한 명이 지난 1년 동안 평생학습에 참여했다. 소득 하위 계층의 참여율은 2년 새 5.6%포인트 올라 전체 상승 폭의 네 배였다.
 category: 사회
 author: 예니뉴스 편집국
-date: 2026-11-22
-status: archived
+date: 2026-12-15
+status: publish
 sources:
   - 복지로, 「2026년 평생교육이용권 신청 시작」(정보제공 교육부, 통계 출처 교육부·한국교육개발원 「한국 성인의 평생학습 실태」) | https://www.bokjiro.go.kr/ssis-tbu/cms/pc/news/news/1309447_1114.html
   - 국가지표체계, 「평생학습 참여율」 지표 (연도별 추이·조사 대상) | https://www.index.go.kr/unify/idx-info.do?idxCd=1555
